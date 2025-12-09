@@ -1,0 +1,48 @@
+Welcome to the RPM Fusion infra wiki!
+
+
+= About Us =
+
+The Infrastructure Team consists of dedicated volunteers and professionals who provide servers, tools and utilities for the RPM Fusion Repositories. We are the people that maintain the servers that run the RPM Fusion Infrastructure.  We're located all over the globe so we communicate primarily by: 
+
+* '''IRC'''
+
+You can find the #rpmfusion-admin channel on [[liberachat|https://liberachat.net/]].
+
+* '''Mailing list'''
+
+The mailing list for the RPM Fusion Infrastructure is [[sysadmin-notify@lists.rpmfusion.org|https://lists.rpmfusion.org/mailman/listinfo/rpmfusion-sysadmin]].
+
+
+= Contribute to RPM Fusion Infrastructure =
+Ready to work with the RPM Fusion Infrastructure team? We're looking for smart, volunteers, dedicated system administrators and developers to help maintain our systems and also write some code. The RPM Fusion Infrastructure team is also a way to give back to the community. Go take a look at our  [[GettingStarted|Getting Started page|]].
+
+
+= Our Architecture =
+
+== Servers and Services ==
+
+* hv01.online
+
+Old infra
+
+
+* hv02.ovh
+
+Newer modern infra
+
+== Domain Names ==
+
+* `rpmfusion.org` : For all visible services.
+* `rpmfusion.net` : For all non-visible services (low level hostnames for example).
+
+== Email Addresses ==
+
+These are all `@rpmfusion.org` email addresses :
+* `buildsys@` : Build system list
+* `accounts@` : XavierLamien
+* `noreply@` : `/dev/null` 
+
+== Mailing Lists ==
+
+See [[Mailing Lists|https://lists.rpmfusion.org|]].
